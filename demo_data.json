@@ -1,0 +1,24 @@
+[
+  {
+    "user_id": 1,
+    "login": "ivanov",
+    "email": "ivanov@example.com",
+    "first_name": "Иван",
+    "last_name": "Иванов",
+    "proposed_client": "client1",
+    "proposed_ws": "ws1",
+    "status": "approved",
+    "proposed_ssh_public_key": "ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQDh8BxnQlFbL0KgqcFaoEYQTBjHd3xnMqO6f55Jq/KP1Yt9VGsUvLkHggRz3XGqJl+qqgSZp/NrHDlySKsLGTw3wk0ImiIGKh2umqFdJr6NRq8WLB/XHqcieIFuDijcb4oJqUKHCjTcfBQ5ckvtlHJ8hg6uRXjraAXU51WQGG1hAMliYYrpAwq95pobJzP4r8GmhoHQYNFCqeZdUfyjdDsTkx49NJEdauaPq8yJaX2Li+jw+GV4fvvbnxvpw7YCj+tLkVD9V4Aa+ykSP+6ZOWuJ/E0Ahc4Nu9taqQRH5SawGD5VxZRqjGZQeNcDtJpgwK2MuXR08ZUBvDl+2s3d demo-key"
+  },
+  {
+    "user_id": 2,
+    "login": "petrov",
+    "email": "petrov@example.com",
+    "first_name": "Петр",
+    "last_name": "Петров",
+    "proposed_client": "client2",
+    "proposed_ws": "ws2",
+    "status": "pending",
+    "proposed_ssh_public_key": "ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQDF5UD8FSWhgmJ04eKWL8XhvrGN1pTFfYGnMlhc0J+cA9X2e6c5Z5Jq/KP1Yt9VGsUvLkHggRz3XGqJl+qqgSZp/NrHDlySKsLGTw3wk0ImiIGKh2umqFdJr6NRq8WLB/XHqcieIFuDijcb4oJqUKHCjTcfBQ5ckvtlHJ8hg6uRXjraAXU51WQGG1hAMliYYrpAwq95pobJzP4r8GmhoHQYNFCqeZdUfyjdDsTkx49NJEdauaPq8yJaX2Li+jw+GV4fvvbnxvpw7YCj+tLkVD9V4Aa+ykSP+6ZOWuJ/E0Ahc4Nu9taqQRH5SawGD5VxZRqjGZQeNcDtJpgwK2MuXR08ZUBvDl+2s3d demo-key2"
+  }
+]
